@@ -1,0 +1,22 @@
+CREATE TABLE players (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    score INT DEFAULT 0,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE games (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    player_id INT,
+    game_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    result VARCHAR(50),
+    score INT,
+    FOREIGN KEY (player_id) REFERENCES players(id)
+);
+
+CREATE TABLE cards (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    suit VARCHAR(20) NOT NULL,
+    card_rank VARCHAR(20) NOT NULL
+);

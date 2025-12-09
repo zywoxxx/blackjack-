@@ -1,0 +1,15 @@
+/Users/eduardo_fsanchez/Casino_ROA/Proyecto_Casino/web-casino-app/backend/src/main/java/com/casino/game/CasinoGame.java
+/Users/eduardo_fsanchez/Casino_ROA/Proyecto_Casino/web-casino-app/backend/src/main/java/com/casino/service/GameManagerService.java
+/Users/eduardo_fsanchez/Casino_ROA/Proyecto_Casino/web-casino-app/backend/src/main/java/com/casino/CasinoApplication.java
+/Users/eduardo_fsanchez/Casino_ROA/Proyecto_Casino/web-casino-app/backend/src/main/java/com/casino/repository/PlayerRepository.java
+/Users/eduardo_fsanchez/Casino_ROA/Proyecto_Casino/web-casino-app/backend/src/main/java/com/casino/api/CasinoController.java
+/Users/eduardo_fsanchez/Casino_ROA/Proyecto_Casino/web-casino-app/backend/src/main/java/com/casino/game/impl/BlackjackGame.java
+/Users/eduardo_fsanchez/Casino_ROA/Proyecto_Casino/web-casino-app/backend/src/main/java/com/casino/service/DeckService.java
+/Users/eduardo_fsanchez/Casino_ROA/Proyecto_Casino/web-casino-app/backend/src/main/java/com/casino/model/Card.java
+/Users/eduardo_fsanchez/Casino_ROA/Proyecto_Casino/web-casino-app/backend/src/main/java/com/casino/game/AbstractCasinoGame.java
+/Users/eduardo_fsanchez/Casino_ROA/Proyecto_Casino/web-casino-app/backend/src/main/java/com/casino/model/PlayerStats.java
+/Users/eduardo_fsanchez/Casino_ROA/Proyecto_Casino/web-casino-app/backend/src/main/java/com/casino/service/GameService.java
+/Users/eduardo_fsanchez/Casino_ROA/Proyecto_Casino/web-casino-app/backend/src/main/java/com/casino/model/GameRequest.java
+/Users/eduardo_fsanchez/Casino_ROA/Proyecto_Casino/web-casino-app/backend/src/main/java/com/casino/service/PlayerService.java
+/Users/eduardo_fsanchez/Casino_ROA/Proyecto_Casino/web-casino-app/backend/src/main/java/com/casino/model/GameResult.java
+/Users/eduardo_fsanchez/Casino_ROA/Proyecto_Casino/web-casino-app/backend/src/main/java/com/casino/model/Player.java
